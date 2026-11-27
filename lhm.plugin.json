@@ -1,0 +1,16 @@
+{
+  "identifier": "simple-photo-gallery",
+  "name": "Simple Photo Gallery",
+  "version": "1.0.0",
+  "author": "Creafex Lab",
+  "authorUrl": "https://creafexlab.com/",
+  "description": "Organize photos and videos into galleries, choose a cover, and share with the audience you select.",
+  "homepage": "https://simple.photo/",
+  "cloudEndpoint": "https://app.simple.photo/api/mcp",
+  "tags": [
+    "photo galleries",
+    "photography",
+    "media organization",
+    "mcp"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "simple-photo-gallery",
+  "version": "1.0.0",
+  "description": "Organize photos and videos into galleries, choose a cover, and share with the audience you select.",
+  "author": {
+    "name": "Creafex Lab",
+    "url": "https://creafexlab.com/",
+    "email": "hey@simple.photo"
+  },
+  "homepage": "https://simple.photo/",
+  "keywords": [
+    "photo galleries",
+    "photography",
+    "media organization",
+    "mcp"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "simple-photo-gallery": {
+      "type": "streamable-http",
+      "url": "https://app.simple.photo/api/mcp"
+    }
+  }
+}
