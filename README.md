@@ -13,3 +13,9 @@ Try this prompt after connecting.
 > Open my trip gallery, suggest sections by place and a cover photo, and show the proposed edits.
 
 [Setup](https://simple.photo/connect-ai/) · [Privacy](https://simple.photo/privacy/) · [Product website](https://simple.photo/)
+
+## Connect with Kiro
+
+[Add Simple Photo Gallery to Kiro](https://kiro.dev/launch/mcp/add?name=simple-photo-gallery&config=%7B%22url%22%3A%22https%3A%2F%2Fapp.simple.photo%2Fapi%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D), then sign in to authorize access.
+
+For support, email [hey@simple.photo](mailto:hey@simple.photo).
