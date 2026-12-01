@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.SimplePhotoGallery/simple-photo-gallery",
+  "title": "Simple Photo Gallery",
+  "description": "Organize photos and videos into galleries, choose a cover, and share with the audience you select.",
+  "version": "1.0.0",
+  "websiteUrl": "https://simple.photo/",
+  "repository": {
+    "url": "https://github.com/SimplePhotoGallery/mcp-plugin",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.simple.photo/api/mcp"
+    }
+  ]
+}
