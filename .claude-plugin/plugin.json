@@ -1,0 +1,21 @@
+{
+  "name": "simple-photo-gallery",
+  "description": "Organize photos and videos into galleries, choose a cover, and share with the audience you select.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Creafex Lab",
+    "url": "https://creafexlab.com/",
+    "email": "hey@simple.photo"
+  },
+  "homepage": "https://simple.photo/",
+  "keywords": [
+    "photo galleries",
+    "photography",
+    "media organization",
+    "mcp"
+  ],
+  "displayName": "Simple Photo Gallery",
+  "repository": "https://github.com/SimplePhotoGallery/mcp-plugin",
+  "privacyPolicyUrl": "https://simple.photo/privacy/",
+  "license": "MIT"
+}
