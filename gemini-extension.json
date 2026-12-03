@@ -1,0 +1,10 @@
+{
+  "name": "simple-photo-gallery",
+  "version": "1.0.0",
+  "description": "Organize photos and videos into galleries, choose a cover, and share with the audience you select.",
+  "mcpServers": {
+    "simple-photo-gallery": {
+      "httpUrl": "https://app.simple.photo/api/mcp"
+    }
+  }
+}
