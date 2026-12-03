@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "simple-photo-gallery",
+  "displayName": "Simple Photo Gallery",
+  "version": "1.0.0",
+  "description": "Organize photos and videos into galleries, choose a cover, and share with the audience you select.",
+  "logo": "assets/antigravity-logo.png",
+  "suggestedPrompts": [
+    "Open my trip gallery, suggest sections by place and a cover photo, and show the proposed edits."
+  ],
+  "author": {
+    "name": "Creafex Lab",
+    "url": "https://creafexlab.com/"
+  },
+  "homepage": "https://simple.photo/connect-ai/",
+  "repository": "https://github.com/SimplePhotoGallery/mcp-plugin",
+  "license": "MIT",
+  "keywords": [
+    "photo galleries",
+    "photography",
+    "media organization",
+    "mcp"
+  ]
+}
