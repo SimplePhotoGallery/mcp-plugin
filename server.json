@@ -3,7 +3,7 @@
   "name": "io.github.SimplePhotoGallery/simple-photo-gallery",
   "title": "Simple Photo Gallery",
   "description": "Organize photos and videos into galleries, choose a cover, and share with the audience you select.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://simple.photo/",
   "repository": {
     "url": "https://github.com/SimplePhotoGallery/mcp-plugin",
@@ -13,6 +13,15 @@
     {
       "type": "streamable-http",
       "url": "https://app.simple.photo/api/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://simple.photo/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
     }
   ]
 }
