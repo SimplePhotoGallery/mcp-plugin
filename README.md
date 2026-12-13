@@ -14,6 +14,8 @@ Try this prompt after connecting.
 
 [Setup](https://simple.photo/connect-ai/) · [Privacy](https://simple.photo/privacy/) · [Product website](https://simple.photo/)
 
+[Organize photos with AI](https://simple.photo/ai-photo-organizer/) · [Private sharing](https://simple.photo/private-photo-sharing/) · [Gallery examples](https://simple.photo/examples/)
+
 ## Claude workflows
 
 Use setup to check the connection, create-gallery for a private draft, organize-gallery for curation, and publish-gallery for a final audience check. The simple-photo-gallery skill guides general gallery management. Requires a Simple Photo account. Storage and optional analysis depend on the account plan. The remote service receives the selected content and tool inputs. Review the [privacy policy](https://simple.photo/privacy/) or contact [support](mailto:hey@simple.photo).
