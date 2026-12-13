@@ -14,6 +14,10 @@ Try this prompt after connecting.
 
 [Setup](https://simple.photo/connect-ai/) · [Privacy](https://simple.photo/privacy/) · [Product website](https://simple.photo/)
 
+## Claude workflows
+
+Use setup to check the connection, create-gallery for a private draft, organize-gallery for curation, and publish-gallery for a final audience check. The simple-photo-gallery skill guides general gallery management. Requires a Simple Photo account. Storage and optional analysis depend on the account plan. The remote service receives the selected content and tool inputs. Review the [privacy policy](https://simple.photo/privacy/) or contact [support](mailto:hey@simple.photo).
+
 ## Connect with Kiro
 
 [Add Simple Photo Gallery to Kiro](https://kiro.dev/launch/mcp/add?name=simple-photo-gallery&config=%7B%22url%22%3A%22https%3A%2F%2Fapp.simple.photo%2Fapi%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D), then sign in to authorize access.
