@@ -17,5 +17,8 @@
   "displayName": "Simple Photo",
   "repository": "https://github.com/SimplePhotoGallery/mcp-plugin",
   "privacyPolicyUrl": "https://simple.photo/privacy/",
-  "license": "MIT"
+  "license": "MIT",
+  "supportUrl": "https://app.simple.photo/connect-ai#support",
+  "documentationUrl": "https://simple.photo/connect-ai/",
+  "termsOfServiceUrl": "https://simple.photo/terms/"
 }
